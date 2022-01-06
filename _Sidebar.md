@@ -1,4 +1,4 @@
 # Panda Server Wiki
 
-- [Overview](Overview.md)
-- [Getting Started](Getting-Started.md)
+- [Overview](Overview)
+- [Getting Started](Getting-Started)
