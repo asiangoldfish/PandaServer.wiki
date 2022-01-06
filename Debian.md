@@ -1,5 +1,4 @@
-Debian
-Also works for other Debian-based systems.
+This guide will also apply to Debian-based systems like Ubuntu.
 
 Install the following packages: curl, git, python3, python3-pip, python3-venv
 
