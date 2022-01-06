@@ -27,7 +27,7 @@ Sub-commands:
     source venv/bin/activate
     npx nodemon serve.py
     ```
-    To set up Nodemon locally, head over to [Getting Started](Getting-Started) and select your operating system. Click [here](https://nodemon.io/) <a href="https://nodemon.io/" target="_blank"> test </a> to learn more about Nodemon.
+    To set up Nodemon locally, head over to [Getting Started](Getting-Started) and select your operating system. Click [here](https://nodemon.io/) to learn more about Nodemon.
 
 ## --download
 Alias: -d
