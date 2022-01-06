@@ -62,6 +62,6 @@ Use panda-manager to launch the server
 panda-manager --start
 ```
 
-You can customize the server with *settigs.ini*. Click [here](Configurations) to learn more this file.
+You can customize the server with [settings.ini](https://github.com/asiangoldfish/PandaServer/blob/main/settings.ini). Click [here](Configurations) to learn more this file.
 
 You are now ready to getting started with the server.
