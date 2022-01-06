@@ -2,7 +2,7 @@ The project is developed with Debian 11, but should work on any other Linux dist
 
 The project includes a utility command panda-manager. This helps managing the project, its dependencies and provides useful information about the project. For a better experience, it is recommended to install some initial dependencies on beforehand before using the panda-manager command.
 
-To find the operating system for your system use the sidebar.
+To find the operating system for your system, find your system in the sidebar under "Getting Started".
 
 # Debian
 Also works for other Debian-based systems.
