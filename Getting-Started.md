@@ -10,7 +10,7 @@ Also works for other Debian-based systems.
 Install the following packages: curl, git, python3, python3-pip, python3-venv
 ```
 sudo apt update
-sudo apt install curl git python3 python3-pip python3-venv -y
+sudo apt install curl git python3 python3-venv -y
 ```
 
 Clone the repository
